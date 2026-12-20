@@ -26,7 +26,7 @@ public:
         cout << Parentname << " " << contactno << endl;
     }
 };
-class Student : public Parent
+class Student :  Parent
 {
 public:
     int rollno;
