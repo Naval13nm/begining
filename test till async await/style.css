@@ -1,0 +1,55 @@
+/* 1. Reset browser defaults so margins don't break your layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121212; /* Added dark background so your white text is visible */
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.parent {
+  display: flex;
+  flex-wrap: wrap; /* FIXED: Changed from 'nowrap' so boxes drop to the next row */
+  justify-content: center;
+  gap: 16px;
+  color: white;
+  width: 100%;
+}
+
+.child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 220px;
+  min-height: 240px; /* FIXED: Changed 'height' to 'min-height' so tall text never overflows */
+  padding: 16px;
+  background-color: #1e1e1e; /* Card background so you can clearly see box boundaries */
+  border-radius: 8px;
+  text-align: center;
+}
+
+.img {
+  width: 100px; /* FIXED: Explicit dimensions so object-fit: cover works properly */
+  height: 100px;
+  border-radius: 50%; /* Optional: makes user avatars circular */
+  object-fit: cover;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.email {
+  width: 100%; /* Required so the paragraph knows where the box edge is */
+  overflow-wrap: break-word; /* FIXED: Forces long emails to wrap instead of colliding */
+  word-break: break-word;
+  font-size: 0.85rem;
+  color: #bbbbbb;
+}

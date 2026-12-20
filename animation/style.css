@@ -1,0 +1,36 @@
+.parent {
+    background-color: rebeccapurple;
+    height: 100px;
+    width: 100px;
+    animation-name: move;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+
+}
+
+@keyframes move {
+    0% {
+        margin-top: 100px;
+        margin-left: 100px;
+        background-color: aqua;
+    }
+
+    50% {
+        margin-top: 100px;
+        margin-left: 200px;
+        background-color: blue;
+    }
+
+    75% {
+        margin-top: 100px;
+        margin-left: 300px;
+        background-color: blueviolet;
+    }
+
+    100% {
+        margin-top: 100px;
+        margin-left: 400px;
+        background-color: brown;
+    }
+}

@@ -1,0 +1,14 @@
+.parent{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding:20px;
+}
+.child{
+    background-color: lightblue;
+    border: 2px solid red;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    height: 100px;
+}

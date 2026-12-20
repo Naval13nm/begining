@@ -41,3 +41,8 @@
 //         console.error(error);
 //     }
 // }
+
+// • 1. Callback Hell: Nesting callbacks inside callbacks created messy, sideways-indented code ("Pyramid of Doom") that was hard to read and debug.
+// • 2. Promises (.then() chaining): Flattened the sideways pyramid into a vertical .then().catch() chain, but too many .then() blocks in a row still created "Promise Hell".
+// • 3. async / await: Built on top of Promises to eliminate .then() chains completely, letting you write async code that reads top-to-bottom like normal synchronous code.
+// • 4. Error Handling: Instead of .catch(), async / await uses standard try { ... } catch (err) { ... } blocks.
