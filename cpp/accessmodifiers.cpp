@@ -64,6 +64,5 @@ int main() {
     Admin adminObj(999, "nav");
     adminObj.boostTotal();       // ✅ Child class updates 'total' to 666 internally
     adminObj.display();          // ✅ Prints: Name: AdminNav, Pass: 999, Total: 666
-
     return 0;
 }
