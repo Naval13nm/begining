@@ -1,3 +1,3 @@
-void sum(int a, int b){
-    //     cout<<a*b;
-    // }
+5000);
+    // totalobj(&count, 12, "name", 45000);
+    // totalobj(&count, 12, "name", 45000);
