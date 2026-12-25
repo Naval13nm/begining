@@ -55,5 +55,8 @@ CASE 1 vs. CASE 2 QUICK COMPARISON
 2. Class `final`    -> `class Child final : public Parent`
    - Inheritance allowed?  NO  (`GrandChild : public Child` gives compiler error)
    - Creating objects?     YES (`new Child()` and `Child c1;` work normally)
+
+   1. final on a function: Can only be used on a virtual function (because non-virtual functions aren't part of runtime overriding anyway). It stops derived classes from overriding that specific function.
+2. final on a class: Does not require any virtual functions at all. It simply stops any other class from inheriting from that class, whether the class has virtual functions, normal functions, or just variables.
 =====================================================================
 */
